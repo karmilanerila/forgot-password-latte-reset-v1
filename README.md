@@ -13,3 +13,5 @@ Writes the line to `entry.txt` (and `output/entry.txt`) and prints it.
 ## License
 
 MIT
+
+Entry: one-line excuse, 120 characters, third reset and a $6 latte.
