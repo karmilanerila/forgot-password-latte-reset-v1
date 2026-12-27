@@ -1,17 +1,4 @@
-# Forgot Your Password Again: The One-Line Excuse
+[![make.fun](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
+[![rank](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/karmilanerila/forgot-password-latte-reset-v1/rank.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
+[![reward](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/karmilanerila/forgot-password-latte-reset-v1/reward.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
 
-One original funny line (120 characters) as the excuse for forgetting a password again, with believable personal details: a third reset this week, a $6 latte for IT at 8:14, and the temporary password forgotten by 8:20.
-
-## Usage
-
-```bash
-python3 main.py
-```
-
-Writes the line to `entry.txt` (and `output/entry.txt`) and prints it.
-
-## License
-
-MIT
-
-Entry: one-line excuse, 120 characters, third reset and a $6 latte.
